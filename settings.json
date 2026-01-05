@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git stash:*)",
+      "Bash(git fetch:*)",
+      "Bash(git checkout:*)",
+      "Bash(yarn install)",
+      "Bash(yarn test:*)",
+      "Bash(git add:*)",
+      "Bash(git ls-tree:*)",
+      "Bash(ls:*)",
+      "Read(~/.claude/**)",
+      "Glob(~/.claude/**)"
+    ],
+    "deny": [],
+    "ask": [],
+    "defaultMode": "plan"
+  },
+  "model": "opus",
+  "enabledPlugins": {
+    "typescript-lsp@claude-plugins-official": true,
+    "pyright-lsp@claude-plugins-official": true,
+    "pr-review-toolkit@claude-plugins-official": true
+  },
+  "alwaysThinkingEnabled": true
+}
